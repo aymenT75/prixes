@@ -597,6 +597,10 @@ html.contrast.dark { --hair: 255 255 255; }
   }
   .sheet small { display: block; margin-top: 5px; font-size: 21px; font-weight: 400; color: rgb(var(--on-sheet-2)); }
   .sheet .grow-text { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+  /* Small legal link under the last sheet on the home screen, same navy as Où aller. */
+  .home-foot { margin-top: -24px; padding: 0 22px calc(env(safe-area-inset-bottom) + 20px); background: rgb(var(--sheet-2)); }
+  .home-foot a { display: inline-flex; min-height: 64px; align-items: center; font-size: 18px; color: rgb(var(--on-sheet-2)); text-decoration: underline; text-underline-offset: 3px; }
+  .home-foot a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; border-radius: 6px; }
 
   .tone-gold { background: var(--gold-fill); color: #14213d; }
   .tone-gold small { color: #14213d; }
@@ -779,6 +783,8 @@ html.contrast.dark { --hair: 255 255 255; }
   html:not(.native) .screen-home { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; align-content: start; }
   html:not(.native) .screen-home > :nth-child(-n + 2) { grid-column: 1 / -1; }
   html:not(.native) .screen-home > .sheet:nth-child(2) { min-height: 300px; }
+  html:not(.native) .home-foot { grid-column: 1 / -1; margin-top: 8px; padding: 0; background: none; text-align: center; }
+  html:not(.native) .home-foot a { color: rgb(var(--color-on-surface-variant)); }
 
   html:not(.native) .sheet,
   html:not(.native) .split { margin-top: 16px; }

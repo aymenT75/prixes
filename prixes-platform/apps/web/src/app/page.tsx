@@ -78,6 +78,9 @@ export default function HomePage() {
         </span>
         <Arrow />
       </Link>
+      <footer className="home-foot">
+        <Link href="/accessibilite">Accessibilité : non conforme</Link>
+      </footer>
     </div>
   );
 }
